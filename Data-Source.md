@@ -1,3 +1,4 @@
+## 해외 데이터
 **1. Kaggle**
 https://www.kaggle.com/
 
@@ -8,7 +9,8 @@ http://archive.ics.uci.edu/ml/index.php
 
 
 ## 한국 데이터
-**1. ODpia**
+**1. ODpia** 
+https://www.odpia.org/selectDataSetList.odpia?high_subj_cd=C1000&start=0
 * 인구·가구(인구동향 / 인구현황 / 인구이동 / 가구현황)
 * 고용·노동·임금(고용현황 / 노동현황 / 임금현황)
 * 교육·문화·과학(교육시설현황 / 문화시설현황)
