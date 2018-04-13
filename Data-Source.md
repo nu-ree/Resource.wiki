@@ -5,6 +5,8 @@ https://www.kaggle.com/
 **2. UCI Machine Learning Repository**
 http://archive.ics.uci.edu/ml/index.php
 
+**3. Where can I find large datasets open to the public? (Quora answer)**
+https://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public
 
 
 
