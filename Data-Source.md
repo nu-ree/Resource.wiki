@@ -14,5 +14,5 @@ https://www.quora.com/Where-can-I-find-large-datasets-open-to-the-public
 **1. ODpia** 
 https://www.odpia.org/selectDataSetList.odpia?high_subj_cd=C1000&start=0
 
-**2. SK Big Data Hub **
+**2. SK Big Data Hub**
 https://www.bigdatahub.co.kr/index.do
